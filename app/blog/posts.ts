@@ -9,6 +9,13 @@ export type BlogPost = {
 
 const externalPosts: BlogPost[] = [
   {
+    title: 'Why Rwanda Keeps Building Apps Around USSD',
+    publishedAt: '2026-12-24',
+    summary:
+      'Five years of building Dial It, what users taught me about convenience, and why I ended up filing a request with Apple.',
+    href: 'https://blog.cedricbahirwe.com/why-rwanda-keeps-building-apps-around-ussd',
+  },
+  {
     title: 'Using State Machines to Model USSD Flows in the Dial It iOS App',
     publishedAt: '2026-05-18',
     summary:
